@@ -1,0 +1,8 @@
+{
+  "uuid": "bbc-radio3@gnome-radio",
+  "name": "BBC Radio 3",
+  "description": "顶栏收听 BBC Radio 3 国际直播，直连 320 或 96 kbps，自动重连，显示 BBC 当前和最近曲目，打开 Apple Music 古典乐作品页，未能匹配时显示搜索结果。收藏当前或最近作品，回听 30 秒 AAC 96 kbps 片段，导出 HTML 和 CSV，支持坚果云 BBC-R3 目录备份。需要 FFmpeg、ffplay、PulseAudio、Python 3、PyGObject、GTK 3 和 curl。",
+  "shell-version": ["42"],
+  "version": 6,
+  "settings-schema": "org.gnome.shell.extensions.bbc-radio3"
+}

@@ -1,0 +1,8 @@
+<schemalist>
+  <schema id="org.gnome.shell.extensions.bbc-radio3" path="/org/gnome/shell/extensions/bbc-radio3/">
+    <key name="bitrate" type="i">
+      <default>320</default>
+      <summary>BBC Radio 3 quality in kbps (320 or 96)</summary>
+    </key>
+  </schema>
+</schemalist>
